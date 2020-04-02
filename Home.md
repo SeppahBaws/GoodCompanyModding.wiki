@@ -2,6 +2,10 @@ Welcome to the GoodCompanyModding wiki!
 
 This wiki will contain (at some point) all the information about modding Good Company.
 
-Currently the second public test of Good Company is running (March 10, 2020 - March 16, 2020), and it is going to release into Early Access on March 31st, 2020.
+Currently Good Company is in its Early Access phase. That means that there are most likely going to be frequent updates and additional features that will probably break some stuff. I can highly recommend you back up your work when modding Good Company at this early stage.
 
-Since this public test is only a week long, there won't be a whole lot of time to thinker around with modding Good Company, but most of the information currently on here should be compatible with the Early Access version of the game.
+---
+
+An additional note on modding:
+
+Chasing Carrots have specified in their roadmap that they are planning on adding modding support at some point during Early Access. When that gets added to Good Company, I will update this wiki to add information about that as soon as possible.
