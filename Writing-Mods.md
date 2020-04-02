@@ -15,7 +15,7 @@ Here are some examples:
 
 Backend modding is already kind of supported in Good Company. The backend uses lua to read in the configuration on the different milestones and such, and it can also run some custom behaviours.
 
-The base directory for the backend mods is `Good Company Beta\mods`.
+The base directory for the backend mods is `Good Company\mods`.
 
 ### Modding the frontend
 
