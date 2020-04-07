@@ -1,4 +1,4 @@
-Your save files are located at `Steam/userdata/<your id>/1110070/remote`
+Your save files are located at `Steam\userdata\<your id>\911430\remote`
 
 # File Format
 
