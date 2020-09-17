@@ -1,4 +1,4 @@
-All the AssetIDs from the AssetCollection (version `0.7.7`)
+All the AssetIDs from the models in the AssetCollection (version `0.7.7`)
 
 These might come in handy if you want to replace the existing models with your own.
 
