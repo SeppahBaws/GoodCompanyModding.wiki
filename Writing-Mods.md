@@ -1,6 +1,6 @@
 Before you can start writing mods for Good Company, you need to know a bit more about the structure of how the game is structured.
 
-Good Company is split up into two parts: a frontend and a backend. The frontend runs Unity 5.3 while the backend is a custom-written C++ DLL.
+Good Company is split up into two parts: a frontend and a backend. The frontend runs Unity 5.6 while the backend is a custom-written C++ DLL.
 
 The backend basically runs the game simulation, while the frontend is basically just a visual representation of what the backend says is going on.
 
